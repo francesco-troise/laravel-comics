@@ -6,3 +6,11 @@
 
 // Bootstrap
 @import 'bootstrap/scss/bootstrap';
+
+
+
+//Import partial css
+@import './partials/header';
+@import './partials/jumbotron';
+@import './partials/footer';
+

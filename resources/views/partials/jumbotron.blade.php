@@ -1,1 +1,1 @@
-<div class="jumbotron"></div>
+<div class="jumbotron-container"></div>
