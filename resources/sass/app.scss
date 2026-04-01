@@ -9,8 +9,76 @@
 
 
 
-//Import partial css
-@import './partials/header';
-@import './partials/jumbotron';
-@import './partials/footer';
+.footer-top {
+    background-image: url('/resources/img/footer-bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow: hidden;
 
+    .footer-logo-bg {
+        background-image: url('/resources/img/dc-logo-bg.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+
+        height: 450px;
+        margin-top: -50px;
+        margin-bottom: -50px;
+    }
+
+    ul li a {
+        color: #959595;
+        text-decoration: none;
+        font-size: 0.9rem;
+        &:hover {
+            color: white;
+        }
+    }
+}
+
+.footer-bottom {
+    background-color: #303030;
+    position: relative;
+    z-index: 10;
+
+    .btn-outline-primary {
+        border-color: #0282f9;
+        &:hover {
+            background-color: #0282f9;
+        }
+    }
+}
+
+//FOOTER
+
+
+.jumbotron-container {
+    height: 400px;
+    background-image: url(/resources/img/jumbotron.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+//JUMBOTRON
+
+header {
+
+    padding-bottom: 0;
+
+    .nav-link {
+        text-transform: uppercase;
+        font-weight: bold;
+        color: #464646;
+        padding-top: 50px;
+        padding-bottom: 50px;
+        border-bottom: 5px solid transparent;
+        display: inline-block;
+
+        &:hover, &.active {
+            color: #0282f9;
+            border-bottom: 5px solid #0282f9;
+        }
+    }
+}
+
+//HEADER
